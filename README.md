@@ -1,3 +1,3 @@
 # crypto-multisender
 
-Crypto Multisender is 
+Crypto Multisender is an offline-first 
