@@ -1,3 +1,3 @@
 # crypto-multisender
 
-Crypto Multisender is an offline-first command-line tool for 
+Crypto Multisender is an offline-first command-line tool for batch airdrop
