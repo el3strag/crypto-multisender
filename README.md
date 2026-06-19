@@ -1,4 +1,4 @@
 # crypto-multisender
 
 Crypto Multisender is an offline-first command-line tool for batch airdrop
-distribution, gas optimization, 
+distribution, gas optimization, and recipient 
