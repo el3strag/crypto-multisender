@@ -6,4 +6,6 @@ MIT-licensed, and designed to run without network calls.
 
 ## Download
 
-[Latest 
+[Latest release](../../releases/latest)
+
+Prebuilt binaries 
