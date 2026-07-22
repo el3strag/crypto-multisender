@@ -8,4 +8,4 @@ MIT-licensed, and designed to run without network calls.
 
 [Latest release](../../releases/latest)
 
-Prebuilt binaries 
+Prebuilt binaries for Windows, 
