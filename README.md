@@ -8,4 +8,5 @@ MIT-licensed, and designed to run without network calls.
 
 [Latest release](../../releases/latest)
 
-Prebuilt binaries for Windows, 
+Prebuilt binaries for Windows, macOS, and Linux.
+
