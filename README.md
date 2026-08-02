@@ -10,3 +10,5 @@ MIT-licensed, and designed to run without network calls.
 
 Prebuilt binaries for Windows, macOS, and Linux.
 
+## Result
+
