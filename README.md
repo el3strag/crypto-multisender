@@ -12,4 +12,4 @@ Prebuilt binaries for Windows, macOS, and Linux.
 
 ## Result
 
-A run reports accepted and 
+A run reports accepted and rejected recipients, duplicate 
