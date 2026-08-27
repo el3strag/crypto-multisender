@@ -13,4 +13,4 @@ Prebuilt binaries for Windows, macOS, and Linux.
 ## Result
 
 A run reports accepted and rejected recipients, duplicate addresses, batch totals, and
-estimated gas. The summary is available 
+estimated gas. The summary is available on the 
