@@ -14,4 +14,6 @@ Prebuilt binaries for Windows, macOS, and Linux.
 
 A run reports accepted and rejected recipients, duplicate addresses, batch totals, and
 estimated gas. The summary is available on the console and in a structured file for
-audit 
+audit trails.
+
+![crypto-multisender 
