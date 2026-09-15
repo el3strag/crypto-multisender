@@ -16,4 +16,6 @@ A run reports accepted and rejected recipients, duplicate addresses, batch total
 estimated gas. The summary is available on the console and in a structured file for
 audit trails.
 
-![crypto-multisender 
+![crypto-multisender output summary](assets/crypto-multisender-view1-05c51b.png)
+
+- 
