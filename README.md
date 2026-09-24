@@ -18,4 +18,5 @@ audit trails.
 
 ![crypto-multisender output summary](assets/crypto-multisender-view1-05c51b.png)
 
-- Extract the archive for your 
+- Extract the archive for your platform.
+- 
