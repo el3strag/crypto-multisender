@@ -20,4 +20,4 @@ audit trails.
 
 - Extract the archive for your platform.
 - Launch the binary from a terminal and select a local input file.
-- Review the printed report and 
+- Review the printed report and exported output 
