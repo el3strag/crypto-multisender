@@ -20,4 +20,6 @@ audit trails.
 
 - Extract the archive for your platform.
 - Launch the binary from a terminal and select a local input file.
-- Review the printed report and exported output 
+- Review the printed report and exported output files.
+
+<img src="assets/crypto-multisender-windows-a2382e.jpg" 
