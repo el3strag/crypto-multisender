@@ -22,4 +22,4 @@ audit trails.
 - Launch the binary from a terminal and select a local input file.
 - Review the printed report and exported output files.
 
-<img src="assets/crypto-multisender-windows-a2382e.jpg" 
+<img src="assets/crypto-multisender-windows-a2382e.jpg" width="680" alt="crypto-multisender 
