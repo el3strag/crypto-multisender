@@ -26,4 +26,5 @@ audit trails.
 
 <details><summary>Secondary capture</summary>
 
-<img src="assets/crypto-multisender-linux-db5aa2.webp" 
+<img src="assets/crypto-multisender-linux-db5aa2.webp" width="670" alt="crypto-multisender Linux">
+
