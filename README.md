@@ -28,4 +28,5 @@ audit trails.
 
 <img src="assets/crypto-multisender-linux-db5aa2.webp" width="670" alt="crypto-multisender Linux">
 
-<img src="assets/crypto-multisender-macos-063343.png" 
+<img src="assets/crypto-multisender-macos-063343.png" width="590" alt="crypto-multisender macOS">
+
