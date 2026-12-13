@@ -32,4 +32,6 @@ audit trails.
 
 </details>
 
-Review results carefully; use of the tool is at your own 
+Review results carefully; use of the tool is at your own risk.
+
+Released under 
