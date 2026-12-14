@@ -34,4 +34,4 @@ audit trails.
 
 Review results carefully; use of the tool is at your own risk.
 
-Released under 
+Released under the MIT 
