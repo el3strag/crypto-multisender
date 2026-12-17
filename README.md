@@ -34,4 +34,4 @@ audit trails.
 
 Review results carefully; use of the tool is at your own risk.
 
-Released under the MIT License. See [LICENSE](LICENSE) 
+Released under the MIT License. See [LICENSE](LICENSE) for details.
